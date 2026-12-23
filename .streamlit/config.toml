@@ -1,0 +1,24 @@
+[client]
+toolbarMode = "viewer"
+
+[server]
+maxUploadSize = 5
+
+[browser]
+gatherUsageStats = false
+
+[theme]
+font = "sans-serif"
+baseRadius = "medium"
+
+[theme.light]
+primaryColor = "#6d28d9"
+backgroundColor = "#ffffff"
+secondaryBackgroundColor = "#f4f2fb"
+textColor = "#191919"
+
+[theme.dark]
+primaryColor = "#a78bfa"
+backgroundColor = "#14121c"
+secondaryBackgroundColor = "#1f1b2e"
+textColor = "#efefef"
