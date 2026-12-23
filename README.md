@@ -4,7 +4,10 @@
 
 <p align="center"><b>Find out which ad channels actually drive revenue, where the next dollar works hardest, and how to re-split the same budget for more return, with honest uncertainty on every number.</b></p>
 
+<p align="center"><a href="https://mixwise-ai-zubairlabs.streamlit.app/"><b>▶ Open the live app: mixwise-ai-zubairlabs.streamlit.app</b></a></p>
+
 <p align="center">
+<a href="https://mixwise-ai-zubairlabs.streamlit.app/"><img src="https://static.streamlit.io/badges/streamlit_badge_black_white.svg" alt="Open in Streamlit"></a>
 <a href="https://github.com/muhammadzubair-data/mixwise-ai-marketing-mix-modeling/actions/workflows/ci.yml"><img src="https://github.com/muhammadzubair-data/mixwise-ai-marketing-mix-modeling/actions/workflows/ci.yml/badge.svg" alt="CI"></a>
 <img src="https://img.shields.io/badge/Python-3.11%20%7C%203.12-3b1f86?logo=python&logoColor=white" alt="Python">
 <img src="https://img.shields.io/badge/Streamlit-1.52-6d28d9?logo=streamlit&logoColor=white" alt="Streamlit">
@@ -13,6 +16,19 @@
 </p>
 
 ![MixWise AI overview](assets/screenshots/overview.png)
+
+## Live app
+
+**https://mixwise-ai-zubairlabs.streamlit.app/** runs on Streamlit Community Cloud, deployed from `app.py` on `main` with Python 3.11.
+
+Checked in a browser after deployment on 23 Dec 2026:
+
+- The overview shows the same demo results as the local run (156 weeks, $20.35M media-driven revenue, blended ROAS 2.49, holdout error 1.2% vs 3.2% without media).
+- Uploading `sample_data/messy_export.csv` (semicolons, renamed columns, `$` strings, shuffled rows, one blank cell) is read and auto-mapped: 156 weeks, 5 channels, 2 controls, with warnings for the sorting and the blank cell.
+- On that upload, the Budget Optimizer re-splits the same budget for about +$7.7k a week (90% range $4.8k–$9.2k). All five response curves render, scenarios save, Diagnostics hides the demo-only truth table, and export buttons are present.
+- "Remove uploaded data" returns the session to the demo, and the dark theme renders correctly.
+
+The free tier puts the app to sleep after a while without visitors; the first visit after that takes about a minute to wake it.
 
 ## Why this project
 
